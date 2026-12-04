@@ -1,325 +1,140 @@
-<!DOCTYPE html>
-<html lang="pt-BR" data-theme="light">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Currículo de Gustavo da Conceição Sobrinho - Suporte Técnico em TI | Manutenção de Hardware & Redes | Front-End">
-    <meta name="theme-color" content="#0f172a">
-    <title>Gustavo da Conceição Sobrinho | Currículo</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Currículo de Gustavo da Conceição Sobrinho. Suporte técnico em TI, manutenção de hardware, redes e desenvolvimento front-end.">
+  <title>Gustavo da Conceição Sobrinho | Currículo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="./script.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <!-- Skip Link for Accessibility -->
-    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio"><span class="monogram">GS</span><span>Currículo<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Seções do currículo">
+        <a href="#experiencia">Experiência</a>
+        <a href="#conhecimentos">Conhecimentos</a>
+        <a href="#projetos">Projetos</a>
+      </nav>
+      <div class="actions">
+        <button id="theme" class="button theme" type="button" aria-label="Modo escuro" aria-pressed="false"><i data-lucide="moon" aria-hidden="true"></i><i data-lucide="sun" aria-hidden="true"></i><span class="sr-only">Modo escuro</span></button>
+        <button id="print" class="button primary" type="button" aria-label="Salvar como PDF / Imprimir"><i data-lucide="file-down" aria-hidden="true"></i><span class="pdf-long">Salvar PDF</span><span class="pdf-short">PDF</span></button>
+      </div>
+    </div>
+  </header>
 
-    <!-- Theme Toggle (will be injected by JS) -->
-    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema" type="button">
-        <span class="theme-icon" aria-hidden="true"></span>
-    </button>
-
-    <!-- Progress Bar -->
-    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
-
-    <header class="header" role="banner">
-        <div class="container header-content">
-            <div class="header-info">
-                <h1 class="name">GUSTAVO DA CONCEIÇÃO SOBRINHO</h1>
-                <p class="subtitle">Suporte Técnico em TI | Manutenção de Hardware &amp; Redes | Front-End</p>
-                <div class="location" aria-label="Localização">
-                    <i data-lucide="map-pin" aria-hidden="true"></i>
-                    <span>Candangolândia - DF</span>
-                </div>
-            </div>
-            <div class="header-actions">
-                <div class="contact-links">
-                    <a href="tel:+5561996842426" class="contact-link" data-copy="(61) 99684-2426" aria-label="Telefone/WhatsApp: (61) 99684-2426">
-                        <i data-lucide="phone" aria-hidden="true"></i>
-                        <span>(61) 99684-2426</span>
-                    </a>
-                    <a href="mailto:gustiavow@gmail.com" class="contact-link" data-copy="gustiavow@gmail.com" aria-label="E-mail: gustiavow@gmail.com">
-                        <i data-lucide="mail" aria-hidden="true"></i>
-                        <span>gustiavow@gmail.com</span>
-                    </a>
-                    <a href="https://linkedin.com/in/gustavo-sobrin" target="_blank" rel="noopener noreferrer" class="contact-link social" aria-label="LinkedIn">
-                        <i data-lucide="linkedin" aria-hidden="true"></i>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="https://github.com/gustiavo" target="_blank" rel="noopener noreferrer" class="contact-link social" aria-label="GitHub">
-                        <i data-lucide="github" aria-hidden="true"></i>
-                        <span>GitHub</span>
-                    </a>
-                </div>
-                <button id="print-btn" class="btn btn-primary" aria-label="Salvar como PDF / Imprimir" type="button">
-                    <i data-lucide="printer" aria-hidden="true"></i>
-                    <span>Salvar como PDF</span>
-                </button>
-            </div>
-        </div>
+  <main id="conteudo" class="wrap">
+    <header class="hero" id="inicio">
+      <div class="hero-main">
+        <p class="location"><i data-lucide="map-pin" aria-hidden="true"></i>Candangolândia - DF</p>
+        <h1>Gustavo da Conceição<br class="name-break"> Sobrinho<span>.</span></h1>
+        <p class="specialties">Suporte Técnico em TI <span>|</span> Manutenção de Hardware &amp; Redes <span>|</span> Front-End</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><div>GS<span>.</span></div></div>
+      <address class="contacts" aria-label="Contato">
+        <button type="button" data-copy="gustiavow@gmail.com" aria-label="Copiar e-mail gustiavow@gmail.com"><i data-lucide="mail" aria-hidden="true"></i><span>gustiavow@gmail.com</span><i class="copy-icon" data-lucide="copy" aria-hidden="true"></i></button>
+        <button type="button" data-copy="(61) 99684-2426" aria-label="Copiar telefone ou WhatsApp (61) 99684-2426"><i data-lucide="phone" aria-hidden="true"></i><span>(61) 99684-2426</span><i class="copy-icon" data-lucide="copy" aria-hidden="true"></i></button>
+        <a href="https://linkedin.com/in/gustavo-sobrin/" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin" aria-hidden="true"></i><span>LinkedIn</span><span class="print-only">linkedin.com/in/gustavo-sobrin/</span></a>
+        <a href="https://github.com/gustiavo" target="_blank" rel="noopener noreferrer"><i data-lucide="github" aria-hidden="true"></i><span>GitHub</span><span class="print-only">github.com/gustiavo</span></a>
+      </address>
     </header>
 
-    <main id="main-content" role="main">
-        <!-- Objective Section -->
-        <section class="section objective" aria-labelledby="objective-title">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="objective-title" class="section-title">
-                        <i data-lucide="target" aria-hidden="true"></i>
-                        Objetivo
-                    </h2>
-                </header>
-                <div class="section-content">
-                    <p class="objective-text">
-                        Estudante de Técnico em Manutenção e Suporte em Informática no IFB, com experiência em suporte técnico e operacional em ambiente governamental de alta demanda. Busco atuar com suporte técnico e manutenção de computadores, unindo experiência em ambiente governamental de alta demanda com conhecimento em front-end.
-                    </p>
-                </div>
-            </div>
-        </section>
+    <div class="overview">
+      <section class="panel objective" aria-labelledby="objetivo">
+        <h2 id="objetivo"><span class="section-icon"><i data-lucide="user-round" aria-hidden="true"></i></span>Objetivo</h2>
+        <p>Estudante de Técnico em Manutenção e Suporte em Informática no IFB, com experiência em suporte técnico e operacional em ambiente governamental de alta demanda. Busco atuar com suporte técnico e manutenção de computadores, unindo essa experiência ao conhecimento em front-end.</p>
+      </section>
+      <section class="panel experience" id="experiencia" aria-labelledby="experiencia-titulo">
+        <h2 id="experiencia-titulo"><span class="section-icon"><i data-lucide="briefcase-business" aria-hidden="true"></i></span>Experiência profissional</h2>
+        <article class="job">
+          <p class="date">Março 2024 – Julho 2025</p>
+          <h3>Auxiliar Técnico / Suporte Operacional</h3>
+          <p class="organization">RCS Tecnologia · Ministério da Fazenda</p>
+          <ul>
+            <li>Suporte técnico e operacional a usuários em ambiente governamental de alta demanda</li>
+            <li>Atuação multidisciplinar com equipes de TI em infraestrutura de redes e eletrônica</li>
+            <li>Auxílio na manutenção e implementação de melhorias físicas e técnicas em equipamentos e estações de trabalho</li>
+            <li>Atendimento Help Desk / Suporte N1, com manutenção preventiva e corretiva de estações, impressoras e periféricos</li>
+          </ul>
+        </article>
+      </section>
+      <section class="panel education" aria-labelledby="formacao">
+        <h2 id="formacao"><span class="section-icon"><i data-lucide="graduation-cap" aria-hidden="true"></i></span>Formação</h2>
+        <ul class="education-list">
+          <li><h3>Técnico em Manutenção e Suporte em Informática</h3><p>Instituto Federal de Brasília - IFB</p><p class="date">Em andamento · Previsão 12/2027</p></li>
+          <li><h3>Desenvolvedor Front-End</h3><p>SENAI · 2023</p></li>
+          <li><h3>Web Design</h3><p>SENAI · 2021</p></li>
+        </ul>
+      </section>
+    </div>
 
-        <!-- Experience Section -->
-        <section class="section experience" aria-labelledby="experience-title">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="experience-title" class="section-title">
-                        <i data-lucide="briefcase" aria-hidden="true"></i>
-                        Experiência Profissional
-                    </h2>
-                </header>
-                <div class="section-content">
-                    <article class="experience-card">
-                        <div class="experience-header">
-                            <div class="experience-title-group">
-                                <h3 class="experience-role">Auxiliar Técnico / Suporte Operacional</h3>
-                                <p class="experience-company">RCS Tecnologia — Ministério da Fazenda</p>
-                            </div>
-                            <time class="experience-period" datetime="2024-03/2025-07">Março 2024 — Julho 2025</time>
-                        </div>
-                        <ul class="experience-activities" role="list">
-                            <li>Suporte técnico e operacional a usuários em ambiente governamental de alta demanda</li>
-                            <li>Atuação multidisciplinar com equipes de TI em infraestrutura de redes e eletrônica</li>
-                            <li>Auxílio na manutenção e implementação de melhorias físicas e técnicas em equipamentos e estações de trabalho</li>
-                            <li>Atendimento Help Desk / Suporte N1, com manutenção preventiva e corretiva de estações, impressoras e periféricos</li>
-                        </ul>
-                    </article>
-                </div>
-            </div>
-        </section>
+    <section class="section" id="conhecimentos" aria-labelledby="conhecimentos-titulo">
+      <h2 id="conhecimentos-titulo"><span class="section-icon"><i data-lucide="terminal" aria-hidden="true"></i></span>Conhecimentos técnicos</h2>
+      <div class="filters" role="group" aria-label="Filtrar conhecimentos técnicos">
+        <button type="button" data-filter="all" aria-pressed="true" aria-controls="categorias">Todos</button>
+        <button type="button" data-filter="support" aria-pressed="false" aria-controls="categorias">Suporte &amp; Hardware</button>
+        <button type="button" data-filter="network" aria-pressed="false" aria-controls="categorias">Redes &amp; Sistemas</button>
+        <button type="button" data-filter="frontend" aria-pressed="false" aria-controls="categorias">Desenvolvimento Front-End</button>
+      </div>
+      <div class="technical-grid" id="categorias">
+        <article class="panel tech" data-category="support">
+          <h3>Suporte &amp; Hardware</h3>
+          <ul>
+            <li>Manutenção de computadores, formatação e instalação de sistemas operacionais</li>
+            <li>Instalação e configuração de softwares, impressoras e periféricos</li>
+            <li>Suporte técnico, Help Desk e atendimento ao usuário (Suporte N1)</li>
+            <li>Manutenção preventiva e corretiva</li>
+          </ul>
+        </article>
+        <article class="panel tech" data-category="network">
+          <h3>Redes &amp; Sistemas</h3>
+          <p>Noções de redes de computadores e backup de dados</p>
+          <ul class="tags"><li>Windows</li><li>Linux</li><li>Pacote Office</li><li>Google Workspace</li></ul>
+        </article>
+        <article class="panel tech" data-category="frontend">
+          <h3>Desenvolvimento Front-End</h3>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Figma</li></ul>
+        </article>
+      </div>
+    </section>
 
-        <!-- Education Section -->
-        <section class="section education" aria-labelledby="education-title">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="education-title" class="section-title">
-                        <i data-lucide="graduation-cap" aria-hidden="true"></i>
-                        Formação
-                    </h2>
-                </header>
-                <div class="section-content">
-                    <div class="education-grid">
-                        <article class="education-card">
-                            <div class="education-icon" aria-hidden="true">
-                                <i data-lucide="book-open"></i>
-                            </div>
-                            <div class="education-info">
-                                <h3 class="education-degree">Técnico em Manutenção e Suporte em Informática</h3>
-                                <p class="education-institution">Instituto Federal de Brasília — IFB</p>
-                                <p class="education-status">Em andamento <span class="education-date">| Previsão: 12/2027</span></p>
-                            </div>
-                        </article>
-                        <article class="education-card">
-                            <div class="education-icon" aria-hidden="true">
-                                <i data-lucide="code"></i>
-                            </div>
-                            <div class="education-info">
-                                <h3 class="education-degree">Desenvolvedor Front-End</h3>
-                                <p class="education-institution">SENAI</p>
-                                <p class="education-date">2023</p>
-                            </div>
-                        </article>
-                        <article class="education-card">
-                            <div class="education-icon" aria-hidden="true">
-                                <i data-lucide="layout"></i>
-                            </div>
-                            <div class="education-info">
-                                <h3 class="education-degree">Web Design</h3>
-                                <p class="education-institution">SENAI</p>
-                                <p class="education-date">2021</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <section class="section" id="projetos" aria-labelledby="projetos-titulo">
+      <h2 id="projetos-titulo"><span class="section-icon"><i data-lucide="folder-code" aria-hidden="true"></i></span>Projetos complementares</h2>
+      <div class="project-grid">
+        <article class="panel project">
+          <span class="project-icon"><i data-lucide="gamepad-2" aria-hidden="true"></i></span>
+          <h3>E-commerce de Games (Geração-G)</h3>
+          <p>Desenvolvimento de interface de loja virtual com foco em design responsivo e experiência do usuário.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li></ul>
+          <a class="repo" href="https://github.com/gustiavo/Geracao-G" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório do Geração-G no GitHub"><i data-lucide="github" aria-hidden="true"></i><span>Ver repositório</span><span class="print-only">github.com/gustiavo/Geracao-G</span></a>
+        </article>
+        <article class="panel project">
+          <span class="project-icon leaf"><i data-lucide="leaf" aria-hidden="true"></i></span>
+          <h3>Projeto Amigo da Onça</h3>
+          <p>Criação de landing page para projeto ambiental com foco em acessibilidade e design limpo.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li></ul>
+          <a class="repo" href="https://github.com/gustiavo/AmigoDaOnsa" target="_blank" rel="noopener noreferrer" aria-label="Ver repositório do Amigo da Onça no GitHub"><i data-lucide="github" aria-hidden="true"></i><span>Ver repositório</span><span class="print-only">github.com/gustiavo/AmigoDaOnsa</span></a>
+        </article>
+      </div>
+    </section>
 
-        <!-- Technical Skills Section -->
-        <section class="section skills" aria-labelledby="skills-title">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="skills-title" class="section-title">
-                        <i data-lucide="cpu" aria-hidden="true"></i>
-                        Conhecimentos Técnicos
-                    </h2>
-                </header>
-                <div class="section-content">
-                    <!-- Filter Tabs -->
-                    <div class="skills-filter" role="tablist" aria-label="Filtrar conhecimentos por categoria">
-                        <button role="tab" class="filter-btn active" data-filter="all" aria-selected="true" aria-controls="skills-panel" type="button">Todos</button>
-                        <button role="tab" class="filter-btn" data-filter="support" aria-selected="false" aria-controls="skills-panel" type="button">Suporte &amp; Hardware</button>
-                        <button role="tab" class="filter-btn" data-filter="networks" aria-selected="false" aria-controls="skills-panel" type="button">Redes &amp; Sistemas</button>
-                        <button role="tab" class="filter-btn" data-filter="frontend" aria-selected="false" aria-controls="skills-panel" type="button">Desenvolvimento Front-End</button>
-                    </div>
+    <section class="section panel skills" aria-labelledby="habilidades">
+      <h2 id="habilidades"><span class="section-icon"><i data-lucide="users-round" aria-hidden="true"></i></span>Habilidades</h2>
+      <ul class="tags"><li>Atenção aos detalhes</li><li>Adaptabilidade</li><li>Trabalho em equipe</li><li>Organização</li><li>Bom relacionamento interpessoal</li><li>Capacidade de lidar com público</li></ul>
+    </section>
+  </main>
 
-                    <!-- Skills Panels -->
-                    <div id="skills-panel" role="tabpanel" aria-label="Lista de conhecimentos técnicos">
-                        <!-- Support & Hardware -->
-                        <div class="skills-category" data-category="support">
-                            <h3 class="category-title">
-                                <i data-lucide="hard-drive" aria-hidden="true"></i>
-                                Suporte &amp; Hardware
-                            </h3>
-                            <ul class="skills-list" role="list">
-                                <li>Manutenção de computadores, formatação e instalação de sistemas operacionais</li>
-                                <li>Instalação e configuração de softwares, impressoras e periféricos</li>
-                                <li>Suporte técnico e Help Desk e atendimento ao usuário (Suporte N1)</li>
-                                <li>Manutenção preventiva e corretiva</li>
-                            </ul>
-                        </div>
-
-                        <!-- Networks & Systems -->
-                        <div class="skills-category" data-category="networks">
-                            <h3 class="category-title">
-                                <i data-lucide="network" aria-hidden="true"></i>
-                                Redes &amp; Sistemas
-                            </h3>
-                            <ul class="skills-list" role="list">
-                                <li>Noções de redes de computadores e backup de dados</li>
-                                <li>Windows, Linux, Pacote Office e Google Workspace</li>
-                            </ul>
-                        </div>
-
-                        <!-- Frontend Development -->
-                        <div class="skills-category" data-category="frontend">
-                            <h3 class="category-title">
-                                <i data-lucide="code-2" aria-hidden="true"></i>
-                                Desenvolvimento Front-End
-                            </h3>
-                            <ul class="skills-list" role="list">
-                                <li>HTML5, CSS3, JavaScript</li>
-                                <li>Git, GitHub, VS Code, Figma</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section class="section projects" aria-labelledby="projects-title">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="projects-title" class="section-title">
-                        <i data-lucide="folder-git" aria-hidden="true"></i>
-                        Projetos Complementares
-                    </h2>
-                </header>
-                <div class="section-content">
-                    <div class="projects-grid">
-                        <!-- Project 1 -->
-                        <article class="project-card">
-                            <div class="project-header">
-                                <h3 class="project-title">E-commerce de Games (Geração-G)</h3>
-                                <a href="https://github.com/gustiavo/Geracao-G" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Ver repositório no GitHub">
-                                    <i data-lucide="external-link" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                            <p class="project-description">Desenvolvimento de interface de loja virtual com foco em design responsivo e experiência do usuário.</p>
-                            <div class="project-tech" role="list" aria-label="Tecnologias utilizadas">
-                                <span class="tech-badge" role="listitem">HTML5</span>
-                                <span class="tech-badge" role="listitem">CSS3</span>
-                                <span class="tech-badge" role="listitem">JavaScript</span>
-                                <span class="tech-badge" role="listitem">Bootstrap</span>
-                            </div>
-                            <a href="https://github.com/gustiavo/Geracao-G" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-btn" type="button">
-                                <i data-lucide="github" aria-hidden="true"></i>
-                                Ver no GitHub
-                            </a>
-                        </article>
-
-                        <!-- Project 2 -->
-                        <article class="project-card">
-                            <div class="project-header">
-                                <h3 class="project-title">Projeto Amigo da Onça</h3>
-                                <a href="https://github.com/gustiavo/AmigoDaOnsa" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Ver repositório no GitHub">
-                                    <i data-lucide="external-link" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                            <p class="project-description">Criação de Landing Page para projeto ambiental com foco em acessibilidade e design limpo.</p>
-                            <div class="project-tech" role="list" aria-label="Tecnologias utilizadas">
-                                <span class="tech-badge" role="listitem">HTML5</span>
-                                <span class="tech-badge" role="listitem">CSS3</span>
-                                <span class="tech-badge" role="listitem">JavaScript</span>
-                            </div>
-                            <a href="https://github.com/gustiavo/AmigoDaOnsa" target="_blank" rel="noopener noreferrer" class="btn btn-secondary project-btn" type="button">
-                                <i data-lucide="github" aria-hidden="true"></i>
-                                Ver no GitHub
-                            </a>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Soft Skills Section -->
-        <section class="section soft-skills" aria-labelledby="soft-skills-title">
-            <div class="container">
-                <header class="section-header">
-                    <h2 id="soft-skills-title" class="section-title">
-                        <i data-lucide="users" aria-hidden="true"></i>
-                        Habilidades Comportamentais
-                    </h2>
-                </header>
-                <div class="section-content">
-                    <div class="soft-skills-grid" role="list" aria-label="Lista de habilidades comportamentais">
-                        <span class="soft-skill-badge" role="listitem">Atenção aos detalhes</span>
-                        <span class="soft-skill-badge" role="listitem">Adaptabilidade</span>
-                        <span class="soft-skill-badge" role="listitem">Trabalho em equipe</span>
-                        <span class="soft-skill-badge" role="listitem">Organização</span>
-                        <span class="soft-skill-badge" role="listitem">Bom relacionamento interpessoal</span>
-                        <span class="soft-skill-badge" role="listitem">Capacidade de lidar com público</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer" role="contentinfo">
-        <div class="container">
-            <p class="footer-text">
-                Desenvolvido por <strong>Gustavo da Conceição Sobrinho</strong> — 2026
-            </p>
-            <p class="footer-tech">
-                Feito com <i data-lucide="heart" aria-hidden="true"></i> HTML5, CSS3 e Vanilla JS
-            </p>
-        </div>
-    </footer>
-
-    <!-- Toast Notification Container -->
-    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
-
-    <!-- Scripts -->
-    <script src="script.js"></script>
-    <script>
-        // Initialize Lucide Icons
-        lucide.createIcons();
-    </script>
+  <footer class="wrap footer">
+    <span>Gustavo da Conceição Sobrinho</span>
+    <a href="#inicio">Voltar ao início</a>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-atomic="true"></div>
+  <div id="filter-status" class="sr-only" role="status"></div>
 </body>
 </html>
